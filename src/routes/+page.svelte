@@ -1,0 +1,28 @@
+<script>
+</script>
+
+<main>
+	<h1>Creating a Volume Control everyday.</h1>
+	<p>Note: May not be useful.</p>
+	<div>
+		<ol>
+			<li><a href="/day/1">Day 1</a></li>
+			<li><a href="/day/2">Day 2</a></li>
+		</ol>
+	</div>
+</main>
+
+<style>
+	main {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		padding-top: 3rem;
+		gap: 1rem;
+	}
+
+	h1 {
+		text-align: center;
+	}
+</style>

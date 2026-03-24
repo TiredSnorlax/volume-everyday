@@ -25,14 +25,14 @@
 	<div class="header">
 		<div class="day">
 			<button onclick={goPrev}><ChevronLeft /></button>
-			<h1>Day 1</h1>
+			<h1>Day {DAY}</h1>
 			<button onclick={goNext}><ChevronRight /></button>
 		</div>
 		<p class="title">{DESCRIPTION}</p>
 	</div>
 
 	<div class="content">
-		<p class="volume-number">{volume}%</p>
+		<p class="volume-number">{volume.toFixed(2)}%</p>
 		<input class="slider" type="range" min="0" max="100" bind:value={volume} />
 	</div>
 </main>

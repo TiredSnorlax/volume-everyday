@@ -59,7 +59,7 @@
 	</div>
 
 	<div class="content">
-		<p class="volume-number">{volume}%</p>
+		<p class="volume-number">{volume.toFixed(2)}%</p>
 		<div class="controller">
 			<div class="slider">
 				<span style="width: {volume}%"></span>

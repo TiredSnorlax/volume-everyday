@@ -90,8 +90,4 @@
 	.volume-number {
 		font-size: 3rem;
 	}
-
-	.slider {
-		width: 300px;
-	}
 </style>

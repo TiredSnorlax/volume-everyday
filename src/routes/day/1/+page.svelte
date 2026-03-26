@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import { goto } from '$app/navigation';
 	import { ChevronLeft, ChevronRight } from '@lucide/svelte';
 
@@ -58,6 +58,7 @@
 
 	.title {
 		font-size: 2rem;
+		text-align: center;
 	}
 
 	.day {

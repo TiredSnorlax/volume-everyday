@@ -11,6 +11,8 @@
 			<li><a href="/day/3">Day 3</a></li>
 			<li><a href="/day/4">Day 4</a></li>
 			<li><a href="/day/5">Day 5</a></li>
+			<li><a href="/day/6">Day 6</a></li>
+			<li><a href="/day/7">Day 7</a></li>
 		</ol>
 	</div>
 </main>

@@ -43,7 +43,6 @@
 		flex-direction: column;
 		align-items: center;
 
-		overflow: hidden;
 		width: 100vw;
 		height: 100vh;
 
